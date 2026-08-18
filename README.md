@@ -1,7 +1,14 @@
 <img width="570" height="142" alt="Kuroboron_panel_github" src="https://github.com/user-attachments/assets/ada6bae7-c8c9-4612-bc1c-5aa756a7ccc9" />
 
 
-# 🐦🌙 Kuroboron
+# 🐦‍⬛🌙 Kuroboron
+
+> Cybersecurity student from Spain. Curious about technology, strategy, languages, philosophy, and the strange things that make us human.
+
+<details>
+<summary><strong>🐦‍⬛ The story behind Kuroboron</strong></summary>
+
+<br>
 
 There are many things I could write here to introduce myself.
 
@@ -23,7 +30,7 @@ And perhaps that is the best time to start documenting it.
 
 ---
 
-## 💻 The beginning of my path
+## 💻🐦‍🔥 The beginning of my path
 
 I was born in Spain in 2008, and for as long as I can remember, I have been deeply interested in computers and technology.
 
@@ -43,7 +50,7 @@ For now, I am simply building the path that might take me there.
 
 ---
 
-## 🐦 Why a raven?
+## 🐦‍⬛ Why a raven?
 
 Because I think it is the animal I identify with the most.
 
@@ -133,9 +140,9 @@ English will always be essential in technology, and Spanish is my native languag
 
 At the moment:
 
-* 🇪🇸 **Spanish** — Native language.
-* 🇬🇧 **English** — Approximately B2 level, and improving.
-* 🇷🇺 **Russian** — Currently learning.
+- 🇪🇸 **Spanish** — Native language.
+- 🇬🇧 **English** — Approximately B2 level, and improving.
+- 🇷🇺 **Russian** — Currently learning.
 
 I have no intention of stopping there.
 
@@ -273,11 +280,39 @@ I have a long way to go.
 
 But I think that is the most exciting part.
 
-🐦
+🐦‍⬛
 
+</details>
+
+---
+
+# 🛠️ What I'm working on
+
+<!-- Add your current projects here -->
+
+## 🚀 Projects
+
+<!-- Your GitHub repositories will naturally appear below the profile README -->
+
+## 🌐 Languages
+
+- 🇪🇸 Spanish — Native
+- 🇬🇧 English — ~B2
+- 🇷🇺 Russian — Learning
+
+## 🧭 Interests
+
+`Cybersecurity` · `Computer Science` · `Chess` · `Strategy` · `Languages` · `Philosophy` · `Travel`
+
+---
+
+<p align="center">
+  <i>Still at the beginning. Still curious.</i>
+  <br>
+  🐦
+</p>
 <!--
 **kuroboron/kuroboron** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
 Here are some ideas to get you started:
 #Hi there 👋
 - 🔭 I’m currently working on ...
