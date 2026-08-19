@@ -1,4 +1,6 @@
-<img width="570" height="142" alt="Kuroboron_panel_github" src="https://github.com/user-attachments/assets/ada6bae7-c8c9-4612-bc1c-5aa756a7ccc9" />
+<img width="570" height="153" alt="Kuroboron_panel_github" src="https://github.com/user-attachments/assets/de12d4fa-21f1-4e41-a08c-b49277ba14dd" />
+
+
 
 
 # 🐦‍⬛🌙 Kuroboron
